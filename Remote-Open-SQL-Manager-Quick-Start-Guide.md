@@ -18,47 +18,63 @@ To create the function module you may use SE80 or SE37 transactions. Remember to
 
 Type SE37 and fill the function module field with z_remote_open_sql.
 
-<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Documentation_image_4.png">
-  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Documentation_image_4.png width="200">
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/SE37.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/SE37.png width="200">
 </a>
 
 Click on Create and choose a function group where creating the new function module.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275308 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275307)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/CreateFunctionModule.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/CreateFunctionModule.png width="200">
+</a>
 
 If you want you may create the new function group and the new function module in $TMP (Locale) package. If you will transport the abap code to a production environment you will relocate code in another package.
 
 Click save.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275310 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275309)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_Import.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_Import.png width="200">
+</a>
 
 Now you have to go to Attributes tab to change the function module Processing Type. Check Remote-Enabled Module.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275312 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275311)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_Attributes.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_Attributes.png width="200">
+</a>
 
 Go to Source Code tab. Select all text and delete it.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275314 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275313)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_SourceCodeEmpty.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_SourceCodeEmpty.png width="200">
+</a>
 
 Now go to Remote Open SQL Manager and select all text contained into Abap Code To Install tab.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275316 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275315)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/AbapCodeToInstall.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/AbapCodeToInstall.png width="200">
+</a>
 
 Copy it and past it into Source Code. Then activate it.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275318 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275317)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_SourceCode.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Z_REMOTE_OPEN_SQL_SourceCode.png width="200">
+</a>
 
 Now you have completed the ABAP code installation of Remote Open SQL solution.
 
 ## Creating a new destination
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275320 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275319)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/LogonParameters.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/LogonParameters.png width="200">
+</a>
 
 Go to Logon parameters tab.
 
 Create a new destination and fill logon parameters.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275322 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275321)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/NewDestination.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/NewDestination.png width="200">
+</a>
 
 ## Setting Options
 
@@ -70,7 +86,9 @@ Remote Open SQL Manager is able to export data into three type of files:
 
 3\. Access Database
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275324 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275323)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Options.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Options.png width="200">
+</a>
 
 You may let all fields empty but if you want to download and open huge text files containing millions records I suggest you to use Large Text File Viewer at [http://www.swiftgear.com/](http://www.swiftgear.com/).
 
@@ -78,15 +96,21 @@ You may let all fields empty but if you want to download and open huge text file
 
 Go to Remote Open SQL Queries tab.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275326 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275325)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries.png width="200">
+</a>
 
 Create a new query, for example a query to select all fields and all records of MARA (General Material Data) table.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275328 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275327)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries2.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries2.png width="200">
+</a>
 
 Actually the Remote Open SQL Grammar is under construction but you may see current syntax at Remote Open SQL Grammar tab.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275330 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275329)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlGrammar.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlGrammar.png width="200">
+</a>
 
 From version 1.0.3.0 you may create queries with joins, column aliases and table aliases .
 
@@ -94,15 +118,25 @@ From version 1.0.3.0 you may create queries with joins, column aliases and table
 
 Starting the query you will see subsequent screens:
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275332 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275331)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries3.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries3.png width="200">
+</a>
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275334 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275333)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries4.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries4.png width="200">
+</a>
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275336 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275335)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries5.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries5.png width="200">
+</a>
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275338 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275337)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries6.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries6.png width="200">
+</a>
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275340 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275339)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries7.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries7.png width="200">
+</a>
 
 When query is executed you may open resulting file clicking Open Query Result button.
 
