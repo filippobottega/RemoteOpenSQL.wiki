@@ -121,22 +121,27 @@ Starting the query you will see subsequent screens:
 <a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries3.png">
   <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries3.png width="200">
 </a>
+<p/>
 
 <a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries4.png">
   <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries4.png width="200">
 </a>
+<p/>
 
 <a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries5.png">
   <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries5.png width="200">
 </a>
+<p/>
 
 <a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries6.png">
   <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries6.png width="200">
 </a>
+<p/>
 
 <a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries7.png">
   <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/RemoteOpenSqlQueries7.png width="200">
 </a>
+<p/>
 
 When query is executed you may open resulting file clicking Open Query Result button.
 
