@@ -1,7 +1,5 @@
 <div class="wikidoc">
 
-# Remote Open SQL Manager Quick Start Guide
-
 ## Introduction
 
 Remote Open SQL Manager is a GUI for the library RemoteOpenSQLLib.
