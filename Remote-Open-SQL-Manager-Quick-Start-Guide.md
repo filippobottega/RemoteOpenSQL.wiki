@@ -18,7 +18,9 @@ To create the function module you may use SE80 or SE37 transactions. Remember to
 
 Type SE37 and fill the function module field with z_remote_open_sql.
 
-[![image](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275306 "image")](http://download.codeplex.com/Download?ProjectName=remoteopensql&DownloadId=275305)
+<a href="https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Documentation_image_4.png">
+  <img src=https://github.com/filippobottega/RemoteOpenSQL/blob/master/docs/Documentation_image_4.png width="200">
+</a>
 
 Click on Create and choose a function group where creating the new function module.
 
